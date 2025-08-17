@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+.img {
+    color: #9CAF88 + #D4AF37;
+    color:#008080;
+    color:#F8F9F4;
+    color:	#2F2F2F;
+    color:	#708090; 
+}
+@theme {
+  --color-primary : #6A0DAD;
+  --color-accent : 	#D8B4FE;  
+  --color-textClr : #F8F9F4;
+  --color-textDark : #1f2d3d;
+  --color-lightGray : #EAEAEA;
+}
